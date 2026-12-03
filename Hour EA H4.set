@@ -1,0 +1,14 @@
+Lots=0.02
+MagicNumber=123456
+TP_Points=55
+SL_Points=0
+Slippage=5.0
+UseDualHedge=false
+UseHourRange=true
+StartHour=13
+EndHour=23
+TimeOffsetHours=6
+EntryOnCloseOnly=true
+AllowNewIfFloatingNegative=false
+UseMaxOpenBars=false
+MaxOpenBars=3
